@@ -1,31 +1,19 @@
 
 # Arthur Pereira [Art5019]
 
+- 🎓Third semester of CS at UFSC
 - 🎓Technical Degree in IT at: IFSC - Gaspar.
-- 🎯Main Goal: Become a full-stack developer.
-- ☕My stronger interest: Back-End development with Java.
 
-## Where and what I studied:
-
-### Technical Degree in IT at IFSC Gaspar:
-- ☕Java
-- 🎮C# for Unity Game Development
+## My Skills:
+- ☕Java and Spring Boot
+- 🐍Python
 - 🖥️MySQL
-- 🐍Notions of C, Python and Operational Systems.
 - 🌐Web: HTML, CSS and Javascript.
-
-### Java Microsservices Udemy Course [25%]
-- 🛜Creating RESTful APIs with Spring Boot
-  - Spring Security
-  - HATEOAS
-  - Content Negotiation/Custom JSON Serialization
-  - JPA Entities, Repositories, Services, DTOs and Controllers.
-  - Swagger. 
-- ✅Testing with Mockito
+- 🎮C# for Unity Game Development
+- ✅Testing with JUnit and Mockito
 - 🐋Docker
 - 📧Postman
 
 Other Skills:
  - 👂Leadership: Almost every year of both high and elementary school I was part of a club or group, such as dance, drama, writing or social studies, so in all those places and also by the many times I was the class leader, I learned how to work together with people that had different views and different interests, and how to respectfully share my opinions.
-- 🧠Loving to Learn: I really like to learn new stuff, and when I'm not programming with my spare time, I'm probably studying something such as history, economy or chinese.
-- ⏲️Time management: During my time at high school I had a lot of responsabilities with myself and others to put together, yet I always found a way to never deliver something later than it should be.
+- 🧠Loving to Learn: I really like to learn new stuff, and when I'm not programming with my spare time, I'm probably studying something such as history, economy or other languages and cultures.
